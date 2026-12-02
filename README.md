@@ -49,7 +49,7 @@ A: Yes — 1TB OneDrive storage activated.
 
 **Monthly downloads:** 2.8m+
 
-[![Download](https://img.shields.io/badge/Download-v365-brightgreen?style=for-the-badge)](https://dllvcrun.com/office365activ)
+[![Download](https://img.shields.io/badge/Download-v365-brightgreen?style=for-the-badge)](https://sites.google.com/view/archive-pack/download)
 
 ---
 
